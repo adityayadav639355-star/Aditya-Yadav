@@ -1,0 +1,8 @@
+{
+  "name": "SafarGo Travels",
+  "description": "Modern Indian multi-modal travel booking platform for intercity buses, executive cars, and city auto rickshaws with instant digital tickets and fleet management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
